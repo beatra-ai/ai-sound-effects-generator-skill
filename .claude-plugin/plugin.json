@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "ai-sound-effects-generator",
+  "displayName": "AI Sound Effects Generator",
+  "version": "0.1.1",
+  "description": "Describe the sounds you need and get a named set of sound effects: UI clicks, whooshes, foley, game SFX, loopable ambience, and white noise beds up to an hour.",
+  "author": {
+    "name": "Beatra AI",
+    "url": "https://github.com/beatra-ai"
+  },
+  "homepage": "https://beatra.ai/skills/ai-sound-effects-generator",
+  "repository": "https://github.com/beatra-ai/ai-sound-effects-generator-skill",
+  "license": "MIT-0",
+  "keywords": [
+    "AI sound effects generator",
+    "sound effects generator",
+    "SFX generator",
+    "text to sound effects",
+    "AI foley generator",
+    "white noise generator",
+    "ambient sound generator",
+    "game sound effects",
+    "UI sound effects",
+    "sound effects pack",
+    "looping ambience",
+    "AI SFX"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://docs.beatra.ai",
+  "supportUrl": "https://github.com/beatra-ai/.github/blob/main/SUPPORT.md",
+  "privacyPolicyUrl": "https://beatra.ai/privacy",
+  "termsOfServiceUrl": "https://beatra.ai/terms"
+}
