@@ -19,7 +19,7 @@
 
 | Skill | Entry point | Version |
 | --- | --- | --- |
-| [`ai-sound-effects-generator`](skills/ai-sound-effects-generator) | [SKILL.md](skills/ai-sound-effects-generator/SKILL.md) | 0.1.1 |
+| [`ai-sound-effects-generator`](skills/ai-sound-effects-generator) | [SKILL.md](skills/ai-sound-effects-generator/SKILL.md) | 0.1.2 |
 
 本仓库由 [beatra-ai/beatra-skills](https://github.com/beatra-ai/beatra-skills/tree/main/skills/ai-sound-effects-generator) 自动发布，问题请到那里反馈。
 
